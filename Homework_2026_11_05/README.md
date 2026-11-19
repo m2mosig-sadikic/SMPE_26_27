@@ -19,10 +19,10 @@
 2. [Attention Is All You Need](#paper-2)
 3. [On the Refinement of DHTs](#paper-3)
 4. [Deep Latent Mixture Model for Recommendation](#paper-4)
-5. [Paper 5](#paper-5)
-6. [Paper 6](#paper-6)
-7. [Paper 7](#paper-7)
-8. [Paper 8](#paper-8)
+5. [A Relational Model of Data for Large Shared Data Banks](#paper-5)
+6. [Chord: A Scalable Peer-to-Peer Lookup Protocol for Internet Applications](#paper-6)
+7. [Deep Factorization Model for Robust Recommendation](#paper-7)
+8. [Enhancing Sentiment Analysis through Text Classification Using Data Mining Approach](#paper-8)
 9. [Paper 9](#paper-9)
 10. [Paper 10](#paper-10)
 11. [Paper 11](#paper-11)
@@ -123,4 +123,100 @@ No. It is an arXiv preprint with no peer review, no citations, and no academic s
 
 This paper is a subtler trap than Paper 3: the introduction reads plausibly and cites real papers, which could fool a hasty reader. The break happens at Section 2 where the content becomes pure mathematical nonsense unrelated to the title. It illustrates that checking only the abstract and introduction is not enough — the method section needs to be read too.
 
+---
+ 
+## Paper 5
+ 
+**Title:** A Relational Model of Data for Large Shared Data Banks  
+**Authors:** E. F. Codd (IBM Research Laboratory)  
+**Year:** 1970 (Communications of the ACM)  
+ 
+### Summary
+ 
+Codd proposes organizing data in large shared databases as collections of **relations** (tables in the mathematical sense), rather than tree-structured or network-pointer models. The core argument is **data independence**: application programs should not need to know how data is physically stored, so that changes to the internal representation don't break them. The paper introduces the relational model (n-ary relations, primary keys, foreign keys), a **normal form** to eliminate nested/non-atomic domains, and a set of operations on relations (projection, join, composition, restriction) to handle redundancy and consistency. It also sketches the idea of a universal data sublanguage based on predicate calculus — which would later become SQL.
+ 
+### Is this paper worth being read?
+ 
+Yes, absolutely. This paper is the theoretical foundation of relational databases, which are still the dominant data storage paradigm 55 years later. Anyone working with data systems needs to understand where these ideas come from.
+ 
+### Is it a famous paper?
+ 
+One of the most famous papers in computer science. It earned Codd the Turing Award in 1981. It directly led to the development of relational database systems (Oracle, DB2, PostgreSQL, MySQL, etc.) and SQL.
+ 
+### Other remarks
+ 
+The paper is dense and mathematical, but remarkably precise. It is striking that Codd wrote this while at IBM, which at the time was invested in hierarchical databases (IMS). The paper implicitly critiques IBM's own products. It took nearly a decade before the industry fully adopted the relational model.
+ 
+---
+ 
+## Paper 6
+ 
+**Title:** Chord: A Scalable Peer-to-Peer Lookup Protocol for Internet Applications  
+**Authors:** Stoica, Morris, Liben-Nowell, Karger, Kaashoek, Dabek, Balakrishnan (UC Berkeley / MIT)  
+**Year:** 2003 (IEEE/ACM Transactions on Networking)  
+ 
+### Summary
+ 
+Chord is a distributed lookup protocol for peer-to-peer systems. It solves one problem only: given a key, find the node responsible for it. The core idea is a **consistent hashing ring** — nodes and keys are assigned identifiers on a circular space, and each key maps to its closest successor node. To avoid linear search, each node maintains a **finger table** of O(log N) shortcuts, allowing any lookup to complete in O(log N) hops. The paper proves correctness and scalability, and handles dynamic membership: nodes can join or leave at any time, and the protocol stabilizes gracefully. Each node needs to know only O(log N) other nodes.
+ 
+### Is this paper worth being read?
+ 
+Yes, especially for anyone working on distributed systems. Chord is one of the cleanest examples of a scalable distributed algorithm with provable guarantees. The design is elegant and the paper is well-structured.
+ 
+### Is it a famous paper?
+ 
+Very much so. It is one of the four foundational DHT papers (alongside CAN, Pastry, and Tapestry), all published around the same time. It has thousands of citations and is a standard reference in distributed systems courses. Chord influenced the design of BitTorrent's DHT and many other systems.
+ 
+### Other remarks
+ 
+The paper is notable for its honesty about limitations: lookup latency can be high because nodes close in identifier space may be far apart in the physical network. The authors address this with a proximity-aware heuristic but acknowledge it is not fully analyzed. Worth noting that the paper was first published as an MIT tech report in 2001, then appeared at SIGCOMM 2001 before this journal version — the SIGCOMM version is the more commonly cited one.
+ 
+---
+ 
+## Paper 7
+ 
+**Title:** Deep Factorization Model for Robust Recommendation  
+**Authors:** Li Wang, Qiang Zhao, Wei Wang (Renmin University of China)  
+**Year:** 2022 (arXiv preprint)  
+ 
+### Summary
+ 
+The paper claims to propose a factorization model with adversarial training for robust recommendation systems. The introduction and related work sections survey adversarial training and matrix factorization methods, citing legitimate papers. Section 3 ("Method") then switches to pure abstract algebra — Grothendieck–Brouwer topoi, Hippocrates categories, Russell isometries — with no connection whatsoever to recommendation systems. The conclusion simply restates the abstract verbatim.
+ 
+### Is this paper worth being read?
+ 
+No. This is another automatically generated fake, identical in structure to Paper 4: a plausible introduction assembled from real papers, followed by a Mathgen-generated mathematics section, with no actual method or results.
+ 
+### Is it a famous paper?
+ 
+No. It is an unreviewed arXiv preprint with no academic standing.
+ 
+### Other remarks
+ 
+This paper is virtually identical in construction to Paper 4 — same institution (Renmin University, same contact email `weiwang@ruc.edu.cn`), same trick of pasting a real-looking intro before nonsense math. The prof is likely showing that this pattern can repeat with different surface-level topics. At this point in the assignment the detection should be quick: check whether Section 3 connects to the stated topic. If it doesn't, it's a fake.
+ 
+---
+ 
+## Paper 8
+ 
+**Title:** Enhancing Sentiment Analysis through Text Classification Using Data Mining Approach  
+**Authors:** Jinhai Zhang (Dongying Vocational Institute, China)  
+**Year:** 2024 (IEEE ICMIII conference)  
+ 
+### Summary
+ 
+The paper surveys sentiment analysis methods — Naive Bayes, SVM, decision trees, CNNs, RNNs — and proposes combining data mining techniques (PCA, clustering, association rule mining) with text classification to improve performance. It describes each method theoretically and reports experiments on a collected dataset, claiming CNNs and RNNs outperform classical approaches on complex data, while SVMs remain competitive for general use.
+ 
+### Is this paper worth being read?
+ 
+Probably not. The writing quality is very poor throughout — the entire text reads like a machine translation from Chinese, with awkward phrasings ("Innocent Bayes", "Credulous Bayes", "Arbitrary Backwoods" for Random Forest, "Bunching" for Clustering). There are no actual numbers in the results section, no tables, and no concrete comparison. The methodology is described in future tense ("will be gathered", "will be executed") rather than past tense, suggesting the experiments may not have been performed. Several references are unrelated to the topic (power electronics papers by "F. An").
+ 
+### Is it a famous paper?
+ 
+No. It is published at a low-tier IEEE conference (Mechatronics, IoT and Industrial Informatics) with no visible impact.
+ 
+### Other remarks
+ 
+This is a good example of a **legitimate but low-quality paper**: it passed some form of peer review and appears on IEEE Xplore, but the content is thin, the writing is unreliable, and the results are unverifiable. It is not a fake in the SCIgen sense — it appears to be a real (if poorly executed) survey — but it illustrates that being published does not mean being credible.
+ 
 ---
