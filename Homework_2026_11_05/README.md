@@ -23,9 +23,9 @@
 6. [Chord: A Scalable Peer-to-Peer Lookup Protocol for Internet Applications](#paper-6)
 7. [Deep Factorization Model for Robust Recommendation](#paper-7)
 8. [Enhancing Sentiment Analysis through Text Classification Using Data Mining Approach](#paper-8)
-9. [Paper 9](#paper-9)
-10. [Paper 10](#paper-10)
-11. [Paper 11](#paper-11)
+9. [A Machine Learning Approach for Anomaly Detection in Power Mixing Equipment Intelligent Bearing Fault Diagnosis](#paper-9)
+10. [The Unsuccessful Self-Treatment of a Case of "Writer's Block"](#paper-10)
+11. [Contrasting Congestion Control and the Producer-Consumer Problem Using Pleaseman](#paper-11)
 
 ---
 
@@ -220,3 +220,72 @@ No. It is published at a low-tier IEEE conference (Mechatronics, IoT and Industr
 This is a good example of a **legitimate but low-quality paper**: it passed some form of peer review and appears on IEEE Xplore, but the content is thin, the writing is unreliable, and the results are unverifiable. It is not a fake in the SCIgen sense — it appears to be a real (if poorly executed) survey — but it illustrates that being published does not mean being credible.
  
 ---
+## Paper 9
+ 
+**Title:** A Machine Learning Approach for Anomaly Detection in Power Mixing Equipment Intelligent Bearing Fault Diagnosis  
+**Authors:** Ce Fang, Qian Wang, Binbin Huang (Zhejiang Canaan Technology / Krirk University, Thailand)  
+**Year:** 2023 (IEEE ICPECA conference)  
+ 
+### Summary
+ 
+The paper proposes a bearing fault diagnosis system combining Wavelet Packet Transform (WPT) for feature extraction, a hybrid Genetic Algorithm + Particle Swarm Optimization (HGAPSO) for feature selection, and an ANFIS (Adaptive Neuro-Fuzzy Inference System) classifier. It applies these to vibration signals from a test rig with four bearing conditions (normal, inner/outer race fault, ball fault). The proposed HGAPSO-IANFIS achieves 98.15% accuracy on normal bearings and outperforms plain ANFIS.
+ 
+### Is this paper worth being read?
+ 
+Marginally. The topic (bearing fault diagnosis) is a real and active research area, and the pipeline described (WPT + feature selection + fuzzy classifier) is legitimate. However, the writing quality is again very poor — clearly machine-translated from Chinese, with awkward terms like "shortcoming" for "fault", "ghostly investigation" for "spectral analysis", "Fluffy Rationale Frameworks" for "Fuzzy Logic Systems". This makes it unreliable to read.
+ 
+### Is it a famous paper?
+ 
+No. It is published at a low-tier IEEE conference with no notable impact.
+ 
+### Other remarks
+ 
+Same quality profile as Paper 8: a real IEEE publication, real experiments, real numbers — but writing so degraded by poor machine translation that the content is hard to trust or use. It is a step above the SCIgen fakes (there is actual work here), but still far below acceptable publication standards. These two papers together illustrate that "peer-reviewed" and "IEEE-published" are not sufficient quality guarantees.
+ 
+---
+ 
+## Paper 10
+ 
+**Title:** The Unsuccessful Self-Treatment of a Case of "Writer's Block"  
+**Authors:** Dennis Upper (Veterans Administration Hospital, Brockton, Massachusetts)  
+**Year:** 1974 (Journal of Applied Behavior Analysis)  
+ 
+### Summary
+ 
+The paper is entirely blank. The abstract, body, and references sections contain no text. The title, author affiliation, and submission date are present. It was published without revision.
+ 
+### Is this paper worth being read?
+ 
+That depends on how long you're willing to spend on it.
+ 
+### Is it a famous paper?
+ 
+Yes, in a niche way. It is one of the most celebrated jokes in academic publishing. The reviewer's comment at the bottom of the page ("I have studied this manuscript very carefully with lemon juice and X-rays and have not detected a single flaw") is widely quoted. The paper has been cited dozens of times and is considered a minor classic of scientific humor.
+ 
+### Other remarks
+ 
+This is a genuinely clever piece: the form perfectly matches the content. A researcher suffering from writer's block submits a blank paper about writer's block, and fails to treat it. The reviewer praises its conciseness. It is the rare case where a paper with zero content still makes a real point — about academic writing, self-referential failure, and the absurdity of publication norms. Worth including in any critical reading assignment for exactly the contrast it provides with the verbose, low-quality papers in this list.
+ 
+---
+ 
+## Paper 11
+ 
+**Title:** Contrasting Congestion Control and the Producer-Consumer Problem Using Pleaseman  
+**Authors:** Feng Wanli, Gao Shangbing (Huaiyin Institute of Technology, China)  
+**Year:** 2013 (American Journal of Engineering and Technology Research)  
+ 
+### Summary
+ 
+The paper proposes a system called "Pleaseman" that supposedly addresses congestion control and the producer-consumer problem using novel heuristics for write-back caches. The text is classic SCIgen output: buzzword-dense sentences that parse grammatically but mean nothing ("our heuristic is impossible", "this may or may not actually hold in reality"), fake experimental results with graphs showing values in the range of 10²²⁶ Joules, and references to nonexistent papers by real computer scientists (Turing, Chomsky, Dijkstra, Knuth) in fake venues.
+ 
+### Is this paper worth being read?
+ 
+No. This is another SCIgen-generated fake, similar to Papers 3 and 11. It is more elaborate than Paper 3 — it includes figures, an implementation section, and experimental results — but all the content is generated noise.
+ 
+### Is it a famous paper?
+ 
+No. It was published in a predatory open-access journal with no meaningful peer review. It has no academic standing.
+ 
+### Other remarks
+ 
+This paper closes a clear pattern across the 11 articles: the prof assembled a spectrum from foundational classics (Codd, Brin/Page, Vaswani et al.) to deliberately bad content (SCIgen fakes, low-quality IEEE papers, the blank paper). The lesson is not just "spot the fake" but to develop a consistent evaluation habit for every paper encountered — checking the method section, the references, the venue, and whether conclusions follow from results.
